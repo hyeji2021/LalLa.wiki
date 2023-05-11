@@ -20,7 +20,7 @@
 코드 및 내부 파일 수정  _[Mod] Login_
 
 #### [Docs]
-README 등의 문서 개정  _[Docs] Wiki _
+README 등의 문서 개정  _[Docs] Wiki_
 
 #### [Design]
 디자인 변경 (css)  _[Design] search position move_
