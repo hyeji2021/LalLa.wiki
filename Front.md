@@ -8,6 +8,7 @@
 <script>includeHTML();</script>
 ```
 이렇게 body 안에 header include, body 밑에 script 작성해두면 코드를 복붙하지 않아도 헤더를 가져올 수 있는 걸로 알고있음
+footer도 이런 방법으로 가져올 수 있음
 
 
 
