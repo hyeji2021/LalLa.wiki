@@ -1,6 +1,9 @@
 ### HTML
 
 ```
+<head>
+    <script src="./include.js"></script>
+<head>
 <body>
     <header include-html="./header.html"></header>
     <-- 본인이 구현한 코드 -->
